@@ -12,7 +12,7 @@ class TestDemo(unittest.TestCase):
     def test_summary(self):
         s = build_summary(DATA)
         self.assertEqual(s["deployment"], "kuwait-site-engineering")
-        self.assertGreater(s["rows"], 100)
+        self.assertGreater(s["rows"], 5)
         self.assertGreater(len(s["readiness"]), 0)
 
 

@@ -1,0 +1,8 @@
+Country Name,Country ISO3,Year,Indicator Name,Indicator Code,Value
+Kuwait,KWT,2021,Liner shipping connectivity index (maximum value in 2004 = 100),IS.SHP.GCNW.XQ,10.2288898332
+Kuwait,KWT,2022,Renewable internal freshwater resources per capita (cubic meters),ER.H2O.INTR.PC,0
+Kuwait,KWT,2025,Fixed broadband subscriptions (per 100 people),IT.NET.BBND.P2,0.853906365957711
+Kuwait,KWT,2024,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,16626.0215144663
+Kuwait,KWT,2020,Container port traffic (TEU: 20 foot equivalent units),IS.SHP.GOOD.TU,863618
+Kuwait,KWT,2023,"Air transport, passengers carried",IS.AIR.PSGR,9499895
+Kuwait,KWT,2025,Mobile cellular subscriptions (per 100 people),IT.CEL.SETS.P2,162.92735608162
