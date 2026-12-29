@@ -1,0 +1,6 @@
+Dataset: 3D models of Helsinki (Energy and Climate Atlas: Basic and energy information of buildings)
+Publisher/Author: Helsingin kaupunginkanslia (City of Helsinki Office of the City Manager)
+Page URL: https://hri.fi/data/en_GB/dataset/helsingin-3d-kaupunkimalli
+Download URL: https://www.hel.fi/hel2/tietokeskus/data/helsinki/kaupunginkanslia/3D-malli/data_atlas.xlsx
+License: Creative Commons Attribution 4.0 (CC BY 4.0)
+Sample file: helsinki_buildings_sample.csv (30 rows, selected columns)

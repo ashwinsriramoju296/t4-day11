@@ -1,0 +1,14 @@
+Deployment: deployment-3-helsinki
+Date: 2026-12-29T03:41:30Z
+Python: Python 3.12.3
+Tests:
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
+
+Data file sha256:
+f1c17c8c7b23d097257c37e4b05cbb7beee182f44e871a58b7f856a5dee059e0  deployment-3-helsinki/data/helsinki_buildings_sample.csv
+
+Neon: deployment_runs table written (see neon_sync.py)
