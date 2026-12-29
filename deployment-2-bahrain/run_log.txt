@@ -1,0 +1,14 @@
+Deployment: deployment-2-bahrain
+Date: 2026-12-29T03:41:29Z
+Python: Python 3.12.3
+Tests:
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
+
+Data file sha256:
+8c415ee9d80d8ebb49e7f06ae8c00d85ff6184b1d956ba8e006c1a1e68502226  deployment-2-bahrain/data/restaurants_cafes_sample.csv
+
+Neon: deployment_runs table written (see neon_sync.py)

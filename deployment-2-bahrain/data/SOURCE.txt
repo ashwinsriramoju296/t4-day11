@@ -1,0 +1,6 @@
+Dataset: Geographical Locations of Restaurants & Cafes
+Publisher/Author: Information & eGovernment Authority (iGA), Geographic Information Systems (GIS) Department
+Page URL: https://www.data.gov.bh/explore/dataset/geographical-locations-of-restaurants-cafes
+Download URL: https://www.data.gov.bh/api/explore/v2.1/catalog/datasets/geographical-locations-of-restaurants-cafes/exports/csv
+License: Bahrain Government Open Data License
+Sample file: restaurants_cafes_sample.csv (first 30 rows)
