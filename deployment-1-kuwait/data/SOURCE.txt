@@ -1,0 +1,6 @@
+Dataset: Kuwait - Infrastructure
+Publisher/Author: World Bank Group (source: World Bank)
+Page URL: https://data.humdata.org/dataset/world-bank-infrastructure-indicators-for-kuwait
+Download URL: https://data.humdata.org/dataset/3864f95c-a93e-47bb-b565-17391ef2d4ae/resource/85796355-f752-4585-a99d-ce95ac38cc26/download/infrastructure_kwt.csv
+License: Creative Commons Attribution (CC BY)
+Sample file: infrastructure_kwt_sample.csv (rows with Year >= 2015)

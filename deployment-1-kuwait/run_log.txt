@@ -1,0 +1,14 @@
+Deployment: deployment-1-kuwait
+Date: 2026-12-29T03:36:57Z
+Python: Python 3.12.3
+Tests:
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+OK
+
+Data file sha256:
+024bcd9f7ed409b105d5819b0a6729a1529469f86d72ed2269afb4fa1ef8d417  deployment-1-kuwait/data/infrastructure_kwt_sample.csv
+
+Neon: deployment_runs table written (see neon_sync.py)
